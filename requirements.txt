@@ -1,0 +1,3 @@
+# Core cleaner, sorter, and undo scripts use only the Python standard library.
+# Optional: enables local read-only page-1 text extraction for PDF sorting.
+PyMuPDF>=1.24.0

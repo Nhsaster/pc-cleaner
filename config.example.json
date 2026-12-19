@@ -1,0 +1,102 @@
+{
+  "dry_run": true,
+  "scan_paths": [
+    "~/Downloads",
+    "~/Documents",
+    "~/Desktop"
+  ],
+  "project_roots": [
+    "~/Projects"
+  ],
+  "telegram_downloads_path": "~/Downloads/Telegram Desktop",
+  "quarantine_dir": "C:\\_ToDelete",
+  "report_dir": "./reports",
+  "antigravity_paths": [],
+  "keep_list": [
+    "C:\\Users\\<USER>\\Desktop\\Do-Not-Touch",
+    "C:\\Users\\<USER>\\Downloads\\important-archive.zip"
+  ],
+  "hard_exclusions": [
+    "C:\\Windows",
+    "C:\\Program Files",
+    "C:\\Program Files (x86)",
+    "\\AppData\\",
+    "\\.git\\",
+    "\\Desktop\\Projects\\"
+  ],
+  "min_age_days": 14,
+  "installer_age_days": 30,
+  "project_idle_days": 60,
+  "circuit_breaker": {
+    "max_files": 300,
+    "max_gb": 10,
+    "max_sort_files": 600
+  },
+  "sort": {
+    "enabled": true,
+    "min_cluster_size": 4,
+    "min_age_days": 1,
+    "sort_sources": [
+      "~/Desktop",
+      "~/Downloads",
+      "~/Downloads/Telegram Desktop"
+    ],
+    "main_folders": {
+      "documents": "~/Documents",
+      "pictures": "~/Pictures",
+      "videos": "~/Videos",
+      "music": "~/Music",
+      "archives": "~/Downloads/Archives",
+      "installers": "~/Downloads/Installers",
+      "desktop_shortcuts": "~/Desktop/Shortcuts"
+    },
+    "sort_desktop_shortcuts": false,
+    "read_local_content": true,
+    "skip_files": [
+      "desktop.ini",
+      "thumbs.db",
+      ".ds_store",
+      "Default.rdp"
+    ],
+    "topics": {
+      "AI-ML": [
+        "machine learning", "deep learning", "neural network",
+        "dataset", "pytorch", "tensorflow", "colab", "llm"
+      ],
+      "University-Study": [
+        "cheatsheet", "cheat sheet", "lecture", "syllabus",
+        "homework", "assignment", "exam", "midterm", "quiz",
+        "tutorial", "chapter", "cours", "exercice", "examen"
+      ],
+      "Engineering-CAD": [
+        "schematic", "pcb", "arduino", "esp32", "kicad",
+        "solidworks", "cad", "circuit", "sensor", "simulation"
+      ],
+      "Business-Finance": [
+        "invoice", "facture", "receipt", "budget",
+        "spreadsheet", "order", "inventory", "marketing"
+      ],
+      "Admin-Legal": [
+        "attestation", "certificate", "passport", "contract",
+        "contrat", "resume", "cv", "application"
+      ],
+      "Screenshots": [
+        "screenshot", "capture", "screen_shot",
+        "image_2026-", "image_2025-"
+      ],
+      "Design-Assets": [
+        "palette", "mockup", "wireframe", "icon",
+        "logo", "banner", "thumbnail", "wallpaper"
+      ]
+    }
+  },
+  "ai_backend": {
+    "enabled": false,
+    "provider": "ollama",
+    "ollama_url": "http://localhost:11434/api/generate",
+    "ollama_model": "llama3.2",
+    "anthropic_env_var": "ANTHROPIC_API_KEY",
+    "anthropic_model": "claude-3-5-haiku-latest",
+    "batch_size": 20
+  }
+}

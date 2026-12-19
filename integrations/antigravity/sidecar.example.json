@@ -1,0 +1,22 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=<IANA_TIMEZONE> 0 20 * * 0",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "Run the weekly PC cleaner using <PYTHON_EXE> <REPO_DIR>\\cleaner.py. Read the newly generated Markdown report in <REPO_DIR>\\reports\\, review any items under 'Needs Review' and the 'Smart Folder Sorting' summary, and summarize the mode (dry-run or applied), quarantine/sort counts, circuit breaker status, and any warnings."
+  ],
+  "restart_policy": "always",
+  "display_name": "Weekly PC Cleanup",
+  "description": "Every Sunday at 8:00 PM (<IANA_TIMEZONE>), runs the safe PC cleaner and summarizes the generated report.",
+  "agent_permissions": {
+    "workspace_uris": [
+      "file:///<REPO_DIR_FORWARD_SLASHES>"
+    ],
+    "access_grants": [
+      "command(<PYTHON_EXE> <REPO_DIR>\\cleaner.py)",
+      "read_file(<REPO_DIR>\\reports)"
+    ]
+  }
+}

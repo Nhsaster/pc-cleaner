@@ -1,0 +1,25 @@
+# Local personal configuration (copy from config.example.json)
+config.json
+*.local.json
+
+# Generated scan reports & logs (contain local filenames and app lists)
+reports/
+*.log
+
+# Quarantine / undo manifests (contain local paths)
+_ToDelete/
+manifest.json
+
+# Secrets & environment files
+.env
+.env.*
+
+# Active Antigravity sidecar config (copy from integrations/antigravity/sidecar.example.json)
+sidecar.json
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
